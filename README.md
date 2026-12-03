@@ -140,3 +140,5 @@ Equity uses current full-size GBP bid liquidation after taker fees and buffer. I
 Sources checked 26 September 2026: [Kraken account maker/taker fees](https://docs.kraken.com/api-reference/account-data/get-trade-volume), [Kraken public trades and per-book trade IDs](https://docs.kraken.com/exchange/api-reference/spot-websocket-v2/trade).
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
