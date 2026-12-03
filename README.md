@@ -138,3 +138,5 @@ Paper cash, orders, fills, open holdings, closed GBP P&L and dust persist atomic
 Equity uses current full-size GBP bid liquidation after taker fees and buffer. If that cannot be priced or traded, equity and open P&L are unavailable. Residual rounding dust is retained by currency but valued at zero and excluded from net GBP results. Rebates are zero. Maximum drawdown is the largest observed after-cost equity decline; missing marks can hide deeper losses. Both positive and negative route exits count in realized results. No positive simulated result demonstrates real execution or future profitability.
 
 Sources checked 26 September 2026: [Kraken account maker/taker fees](https://docs.kraken.com/api-reference/account-data/get-trade-volume), [Kraken public trades and per-book trade IDs](https://docs.kraken.com/exchange/api-reference/spot-websocket-v2/trade).
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
